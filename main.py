@@ -5,7 +5,8 @@ os.environ["PYGAME_HIDE_SUPPORT_PROMPT"] = "1"
 import pygame
 from datetime import datetime, timedelta
 from time import sleep
-from flask import Flask, render_template, request, url_for, redirect, flash, Markup
+from flask import Flask, render_template, request, url_for, redirect, flash
+from markupsafe import Markup
 import bcrypt
 from flask_login import LoginManager, login_user, login_required, logout_user, current_user
 from werkzeug.utils import secure_filename
